@@ -13,6 +13,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 HTML = ROOT / "index.html"
 SKIP_PREFIX = ("#", "mailto:", "tel:", "javascript:", "data:")
